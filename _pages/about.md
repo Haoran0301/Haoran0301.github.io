@@ -19,7 +19,7 @@ redirect_from:
 
 Hi! My name is Haoran Sun (孙皓然). I am a third-year PhD student at the <a href="https://www.pku.edu.cn/">Center on Frontiers of Computing Studies, School of Computer Science, Peking University</a>, advised by <a href="https://cfcs.pku.edu.cn/english/people/faculty/xiaotiedeng/index.htm">Prof. Xiaotie Deng</a>. I received my B.E. in Artificial Intelligence (Tong Class) and B.A. in Economics (Double Major) from <a href="https://yuanpei.pku.edu.cn/">Yuanpei College, Peking University</a> in 2024.
 
-My broader research interests lie at the intersection of game theory and AI — see our survey [\[P1\]]({{ '/papers/' | relative_url }}#P1). A line of my work has investigated how to leverage modern AI technology (neural networks) to discover high-revenue auction mechanisms (see [\[C2\]]({{ '/papers/' | relative_url }}#C2), [\[C7\]]({{ '/papers/' | relative_url }}#C7), and [\[C9\]]({{ '/papers/' | relative_url }}#C9)). More recently, I have been focusing on the training of foundation models, specifically post-training mechanisms and infrastructure (see [\[P5\]]({{ '/papers/' | relative_url }}#P5), [\[C8\]]({{ '/papers/' | relative_url }}#C8), [\[C10\]]({{ '/papers/' | relative_url }}#C10), and [\[C11\]]({{ '/papers/' | relative_url }}#C11)). Moreover, I am also interested in the product form of foundation models, i.e., how to monetize in the LLM era (see [\[P4\]]({{ '/papers/' | relative_url }}#P4) and [\[C6\]]({{ '/papers/' | relative_url }}#C6)).
+My broader research interests lie at the intersection of game theory and AI — see our survey [\[P1\]]({{ '/papers/' | relative_url }}#P1). A line of my work has investigated how to leverage modern AI technology (neural networks) to discover high-revenue auction mechanisms (see [\[C2\]]({{ '/papers/' | relative_url }}#C2), [\[C7\]]({{ '/papers/' | relative_url }}#C7), and [\[C9\]]({{ '/papers/' | relative_url }}#C9)). More recently, I have been focusing on the training of foundation models, specifically post-training mechanisms and infrastructure (see [\[P5\]]({{ '/papers/' | relative_url }}#P5), [\[C8\]]({{ '/papers/' | relative_url }}#C8), [\[C10\]]({{ '/papers/' | relative_url }}#C10), and [\[C11\]]({{ '/papers/' | relative_url }}#C11)). Moreover, I am also interested in the product form of foundation models, i.e., how to monetize in the LLM era (see [\[C12\]]({{ '/papers/' | relative_url }}#C12) and [\[C6\]]({{ '/papers/' | relative_url }}#C6)).
 
 You can find my publications on <a href='https://scholar.google.com/citations?user=kfbX33MAAAAJ'>Google Scholar</a>.
 Reach me at <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>.
@@ -27,6 +27,7 @@ Reach me at <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉 Our paper has been accepted to <b>AAAI 2027</b>!
 - *2026.09*: &nbsp;🎉 Our paper has been accepted to <b>NeurIPS 2026</b>!
 - *2026.07*: &nbsp;🎉 Our paper has been accepted to <b>COLM 2026</b>!
 - *2026.05*: &nbsp;🎉 Honored to be awarded the <b>President Scholarship for PhD Students</b> (2026–2027) at Peking University!
@@ -40,6 +41,8 @@ Reach me at <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
 <span class='anchor' id='publications'></span>
 
 # 📝 Selected Papers (* indicates equal contribution)
+
+## Post-Training
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src="{{ '/images/old_logit.png' | relative_url }}" alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -74,17 +77,6 @@ Zhong Guan\*, Yongjian Guo\*, **Haoran Sun\***, Wen Huang, Shuai Di, Junwu Xiong
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src="{{ '/images/CA-AMA.png' | relative_url }}" alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Enhancing Affine Maximizer Auctions with Correlation-Aware Payment](https://arxiv.org/abs/2602.09455)
-
-**Haoran Sun**, Xuanzhi Xia, Xu Chu, Xiaotie Deng
-
-- Proposed correlation-aware affine maximizer auctions for correlated bidders.
-</div>
-</div>
-
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026</div><img src="{{ '/images/benefits.png' | relative_url }}" alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -93,6 +85,30 @@ Zhong Guan\*, Yongjian Guo\*, **Haoran Sun\***, Wen Huang, Shuai Di, Junwu Xiong
 Siwei Wang$^\*$, Yifei Shen$^\*$, **Haoran Sun$^\*$**, Shi Feng$^\*$, Shang-Hua Teng, Li Dong, Yaru Hao, Wei Chen
 
 - Theoretical analysis of RL methods for LLM planning, revealing benefits and pitfalls.
+</div>
+</div>
+
+## AI for Mechanism Design
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src="{{ '/images/LERA.png' | relative_url }}" alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[LERA: LLM-Enhanced RAG for Ad Auction in Generative Chatbots](https://arxiv.org/abs/2605.16474)
+
+**Haoran Sun**, Xinrui Song, Xinyu Zhang, Zhaohua Chen, Xu Chu, Zhilin Zhang, Chuan Yu, Jian Xu, Bo Zheng, Xiaotie Deng
+
+- Novel RAG-based approach for advertising auction in generative chatbot environments.
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src="{{ '/images/CA-AMA.png' | relative_url }}" alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Enhancing Affine Maximizer Auctions with Correlation-Aware Payment](https://arxiv.org/abs/2602.09455)
+
+**Haoran Sun**, Xuanzhi Xia, Xu Chu, Xiaotie Deng
+
+- Proposed correlation-aware affine maximizer auctions for correlated bidders.
 </div>
 </div>
 
@@ -115,17 +131,6 @@ Zhijian Duan$^\*$, **Haoran Sun$^\*$**, Yichong Xia, Siqiang Wang, Zhilin Zhang,
 **Haoran Sun**, Yurong Chen, Siwei Wang, Wei Chen, Xiaotie Deng
 
 - Mechanism design framework for LLM fine-tuning with multiple reward models.
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IJCAI 2025</div><img src="{{ '/images/GT_and_LLM.png' | relative_url }}" alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Game Theory Meets Large Language Models: A Systematic Survey](https://www.ijcai.org/proceedings/2025/1184.pdf)
-
-**Haoran Sun**, Yusen Wu, Yukun Cheng, Xu Chu
-
-- Comprehensive survey on the intersection of game theory and LLMs.
 </div>
 </div>
 

@@ -23,19 +23,6 @@ redirect_from:
 </div>
 </div>
 
-<span class='anchor bib-ref' id='P4'></span>
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026 NExT-Game</div><img src="{{ '/images/LERA.png' | relative_url }}" alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-**\[P4\]** [LERA: LLM-Enhanced RAG for Ad Auction in Generative Chatbots](https://arxiv.org/abs/2605.16474)
-
-**Haoran Sun**, Xinrui Song, Xinyu Zhang, Zhaohua Chen, Xu Chu, Zhilin Zhang, Chuan Yu, Jian Xu, Bo Zheng, Xiaotie Deng
-
-Presented at ICML 2026 Workshop on New Frontiers in Game-theoretic Learning (NExT-Game)
-- Novel RAG-based approach for advertising auction in generative chatbot environments.
-</div>
-</div>
-
 <span class='anchor bib-ref' id='P3'></span>
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026 RLxF</div><img src="{{ '/images/noisegate.png' | relative_url }}" alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -78,6 +65,19 @@ JDT AI Infra Team
 <span class='anchor' id='publications'></span>
 
 # Conference Papers (* indicates equal contribution)
+
+<span class='anchor bib-ref' id='C12'></span>
+<span class='anchor bib-ref' id='P4'></span>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src="{{ '/images/LERA.png' | relative_url }}" alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**\[C12\]** [LERA: LLM-Enhanced RAG for Ad Auction in Generative Chatbots](https://arxiv.org/abs/2605.16474)
+
+**Haoran Sun**, Xinrui Song, Xinyu Zhang, Zhaohua Chen, Xu Chu, Zhilin Zhang, Chuan Yu, Jian Xu, Bo Zheng, Xiaotie Deng
+
+- Novel RAG-based approach for advertising auction in generative chatbot environments.
+</div>
+</div>
 
 <span class='anchor bib-ref' id='C11'></span>
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src="{{ '/images/old_logit.png' | relative_url }}" alt="sym" width="100%"></div></div>
