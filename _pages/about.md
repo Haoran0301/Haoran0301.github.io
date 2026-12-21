@@ -19,7 +19,7 @@ redirect_from:
 
 Hi! My name is Haoran Sun (孙皓然). I am a third-year PhD student at the <a href="https://www.pku.edu.cn/">Center on Frontiers of Computing Studies, School of Computer Science, Peking University</a>, advised by <a href="https://cfcs.pku.edu.cn/english/people/faculty/xiaotiedeng/index.htm">Prof. Xiaotie Deng</a>. I received my B.E. in Artificial Intelligence (Tong Class) and B.A. in Economics (Double Major) from <a href="https://yuanpei.pku.edu.cn/">Yuanpei College, Peking University</a> in 2024.
 
-My broader research interests lie at the intersection of game theory and AI — see our survey [\[P1\]]({{ '/papers/' | relative_url }}#P1). A line of my work has investigated how to leverage modern AI technology (neural networks) to discover high-revenue auction mechanisms (see [\[C2\]]({{ '/papers/' | relative_url }}#C2), [\[C7\]]({{ '/papers/' | relative_url }}#C7), and [\[C9\]]({{ '/papers/' | relative_url }}#C9)). More recently, I have been focusing on the training of foundation models, specifically post-training mechanisms and infrastructure (see [\[P5\]]({{ '/papers/' | relative_url }}#P5), [\[C8\]]({{ '/papers/' | relative_url }}#C8), [\[C10\]]({{ '/papers/' | relative_url }}#C10), and [\[C11\]]({{ '/papers/' | relative_url }}#C11)). Moreover, I am also interested in the product form of foundation models, i.e., how to monetize in the LLM era (see [\[C12\]]({{ '/papers/' | relative_url }}#C12) and [\[C6\]]({{ '/papers/' | relative_url }}#C6)).
+My broader research interests lie at the intersection of game theory and AI — see our survey [\[P1\]]({{ '/papers/' | relative_url }}#P1). A line of my work has investigated how to leverage modern AI technology (neural networks) to discover high-revenue auction mechanisms (see [\[C2\]]({{ '/papers/' | relative_url }}#C2), [\[C7\]]({{ '/papers/' | relative_url }}#C7), and [\[C9\]]({{ '/papers/' | relative_url }}#C9)). More recently, I have been focusing on the training of foundation models, specifically post-training mechanisms and infrastructure (see [\[C8\]]({{ '/papers/' | relative_url }}#C8), [\[C10\]]({{ '/papers/' | relative_url }}#C10), and [\[C11\]]({{ '/papers/' | relative_url }}#C11)). Moreover, I am also interested in the product form of foundation models, i.e., how to monetize in the LLM era (see [\[C12\]]({{ '/papers/' | relative_url }}#C12) and [\[C6\]]({{ '/papers/' | relative_url }}#C6)).
 
 You can find my publications on <a href='https://scholar.google.com/citations?user=kfbX33MAAAAJ'>Google Scholar</a>.
 Reach me at <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>.
@@ -55,14 +55,14 @@ Zhong Guan\*, Yongjian Guo\*, **Haoran Sun\***, Wen Huang, Shuai Di, Junwu Xiong
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src="{{ '/images/JoyNexus.png' | relative_url }}" alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src="{{ '/images/rsi-exam.png' | relative_url }}" alt="RSI-Exam benchmark overview with example tasks from six research domains" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[JoyNexus: Service-Oriented Multi-Tenant Post-Training for VLA Models](https://arxiv.org/abs/2607.16074)
+[RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research](https://arxiv.org/abs/2612.12838)
 
-**Haoran Sun\***, Wentao Zhang\*, Junyang Hua, Hedan Yang, Yongjian Guo, Yifei Zhang, Xiaolong Xiang, Mingxi Luo, Jing Long, Chen Zhao, Chen Zhou, Wanting Xu, Qiming Yang, Hui Zhang, Song Wang, Xiaodong Bai, Shuai Di, Xu Chu, Xiaotie Deng, Yicheng Gong, Junwu Xiong
- 
-- JoyNexus explores a new service‑oriented paradigm for multi‑tenant VLA post‑training.
+**Haoran Sun** (Task Contributor)
+
+- A benchmark of 80 executable research tasks that evaluates whether AI agents can improve existing methods across six domains.
 </div>
 </div>
 
@@ -85,6 +85,17 @@ Zhong Guan\*, Yongjian Guo\*, **Haoran Sun\***, Wen Huang, Shuai Di, Junwu Xiong
 Siwei Wang$^\*$, Yifei Shen$^\*$, **Haoran Sun$^\*$**, Shi Feng$^\*$, Shang-Hua Teng, Li Dong, Yaru Hao, Wei Chen
 
 - Theoretical analysis of RL methods for LLM planning, revealing benefits and pitfalls.
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src="{{ '/images/GT_LLM_Journal.png' | relative_url }}" alt="Overview of the Game Theory Meets Large Language Models survey" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Game Theory Meets Large Language Models: A Systematic Survey with Taxonomy and New Frontiers](https://arxiv.org/abs/2502.09053)
+
+**Haoran Sun**, Yusen Wu, Peng Wang, Wei Chen, Yukun Cheng, Xiaotie Deng, Xu Chu
+
+- Extended version of our IJCAI 2025 survey with expanded taxonomy and new frontiers.
 </div>
 </div>
 
