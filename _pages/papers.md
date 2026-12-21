@@ -11,6 +11,18 @@ redirect_from:
 
 # Papers in Progress (* indicates equal contribution)
 
+<span class='anchor bib-ref' id='P6'></span>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src="{{ '/images/rsi-exam.png' | relative_url }}" alt="RSI-Exam benchmark overview with example tasks from six research domains" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**\[P6\]** [RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research](https://arxiv.org/abs/2612.12838)
+
+**Haoran Sun** (Task Contributor)
+
+- A benchmark of 80 executable research tasks that evaluates whether AI agents can improve existing methods across six domains.
+</div>
+</div>
+
 <span class='anchor bib-ref' id='P5'></span>
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src="{{ '/images/JoyNexus.png' | relative_url }}" alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
