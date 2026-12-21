@@ -17,7 +17,7 @@ redirect_from:
 
 **\[P6\]** [RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research](https://arxiv.org/abs/2612.12838)
 
-**Haoran Sun** (Task Contributor)
+Task Contributor
 
 - A benchmark of 80 executable research tasks that evaluates whether AI agents can improve existing methods across six domains.
 </div>

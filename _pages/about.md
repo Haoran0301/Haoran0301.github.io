@@ -60,7 +60,7 @@ Zhong Guan\*, Yongjian Guo\*, **Haoran Sun\***, Wen Huang, Shuai Di, Junwu Xiong
 
 [RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research](https://arxiv.org/abs/2612.12838)
 
-**Haoran Sun** (Task Contributor)
+Task Contributor
 
 - A benchmark of 80 executable research tasks that evaluates whether AI agents can improve existing methods across six domains.
 </div>
@@ -88,14 +88,14 @@ Siwei Wang$^\*$, Yifei Shen$^\*$, **Haoran Sun$^\*$**, Shi Feng$^\*$, Shang-Hua 
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src="{{ '/images/GT_LLM_Journal.png' | relative_url }}" alt="Overview of the Game Theory Meets Large Language Models survey" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IJCAI 2025</div><img src="{{ '/images/GT_and_LLM.png' | relative_url }}" alt="Overview of the Game Theory Meets Large Language Models survey" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Game Theory Meets Large Language Models: A Systematic Survey with Taxonomy and New Frontiers](https://arxiv.org/abs/2502.09053)
+[Game Theory Meets Large Language Models: A Systematic Survey](https://www.ijcai.org/proceedings/2025/1184.pdf)
 
-**Haoran Sun**, Yusen Wu, Peng Wang, Wei Chen, Yukun Cheng, Xiaotie Deng, Xu Chu
+**Haoran Sun**, Yusen Wu, Yukun Cheng, Xu Chu
 
-- Extended version of our IJCAI 2025 survey with expanded taxonomy and new frontiers.
+- Comprehensive survey on the intersection of game theory and LLMs.
 </div>
 </div>
 
